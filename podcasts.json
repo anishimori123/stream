@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:59:54.518Z",
+ "updated": "2026-12-02T02:24:15.147Z",
  "shows": [
   {
    "id": "acquired",
@@ -477,6 +477,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "https://lexfridman.com/?p=7841",
+     "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+     "date": "2026-12-01T22:43:29.000Z",
+     "duration": 13681,
+     "size": 164441264,
+     "url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3",
+     "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman."
+    },
+    {
      "id": "https://lexfridman.com/?p=7826",
      "title": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
      "date": "2026-11-19T04:37:34.000Z",
@@ -574,15 +583,6 @@
      "size": 93553684,
      "url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_lars_brownworth.mp3",
      "summary": "Lars Brownworth is a historian, teacher, podcaster, and author specializing in Viking history, medieval Europe, and the Byzantine Empire. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep495-sc See below for timestamps, transcript, and to give f"
-    },
-    {
-     "id": "https://lexfridman.com/?p=6434",
-     "title": "#494 – Jensen Huang: NVIDIA – The $4 Trillion Company & the AI Revolution",
-     "date": "2026-03-23T16:28:42.000Z",
-     "duration": 9133,
-     "size": 116997396,
-     "url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_jensen_huang.mp3",
-     "summary": "Jensen Huang is the co-founder and CEO of NVIDIA, the world’s most valuable company and the engine powering the AI computing revolution. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep494-sc See below for timestamps, transcript, and to give fe"
     }
    ]
   },
