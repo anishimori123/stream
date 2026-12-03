@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.6.1 (2026-12-02, 22:50 PT)
+
+**Time spent:** about 5 minutes
+
+**What changed**
+- The app now always asks GitHub for the newest version of its own files, instead of using a copy the
+  browser kept for up to 10 minutes.
+
+**Why**
+- After v0.6.0 went live, the app still showed v0.5.0 for a while. GitHub Pages tells browsers they may keep
+  a file for 10 minutes, so updates were late.
+
 ## v0.6.0 (2026-12-02, 22:40 PT)
 
 **Time spent:** about 10 minutes
