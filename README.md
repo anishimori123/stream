@@ -43,6 +43,8 @@ safety limiter so it never clips). It's made for listening in the car over Bluet
 - ⚠️ If a show's server doesn't allow it, the player says **"Lounge not allowed by this show"** and plays the
   normal sound. Nothing breaks.
 - ❌ Japan TV and YouTube can't use it. YouTube plays inside its own locked player.
+- On **phones** it uses a **light** version of the Car room (same recipe, about 1/20 of the work), because the
+  full engine is too heavy for a phone and made the sound choppy. PCs use the full engine.
 - Tapping **Lounge OFF** switches back to the original sound instantly (no gap).
 - The app remembers your choice.
 
