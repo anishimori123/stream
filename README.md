@@ -21,6 +21,8 @@ It runs in any browser and can be **installed like an app** on Windows and on an
 | `channels.json` | **The channel and learning list.** Edit this to add or remove items |
 | `podcasts.js` | The Podcasts tab: episode list, play, save for offline, speed, resume |
 | `mixtapes.js` | The Mixtapes tab: J.PERIOD links, add your own audio files, offline play |
+| `lounge.js` | **Lounge sound:** plugs the player into the Mastering Lounge engine (Car room) |
+| `lounge/` | A copy of the Mastering Lounge audio engine |
 | `podcasts-config.json` | **Which podcasts to follow.** Edit this to add or remove shows |
 | `podcasts.json` | Latest episodes. Filled in **automatically** by GitHub; don't edit by hand |
 | `scripts/update-podcasts.mjs` | Reads each show's public feed and writes `podcasts.json` |
@@ -28,6 +30,23 @@ It runs in any browser and can be **installed like an app** on Windows and on an
 | `manifest.webmanifest` | Lets phones and PCs "install" the site as an app |
 | `sw.js` | Service worker: keeps the app's own files so it opens fast |
 | `icons/` | App icons |
+
+## Lounge sound (Mastering Lounge in the player)
+
+The player has a **Lounge ON/OFF** button. When it's ON, the sound goes through the same engine as the
+Mastering Lounge extension, set to its **Car** room (bass you feel, clear voices, even loudness, and a
+safety limiter so it never clips). It's made for listening in the car over Bluetooth.
+
+- ✅ Works for **saved episodes** and **your mixtapes** (they're on your phone).
+- ✅ Works for **streamed episodes** when the show's server allows it. A simple rule: if **⬇ Save** works
+  for that show, Lounge sound works for it too.
+- ⚠️ If a show's server doesn't allow it, the player says **"Lounge not allowed by this show"** and plays the
+  normal sound. Nothing breaks.
+- ❌ Japan TV and YouTube can't use it. YouTube plays inside its own locked player.
+- Tapping **Lounge OFF** switches back to the original sound instantly (no gap).
+- The app remembers your choice.
+
+The engine files are in `lounge/` (see `lounge/README.md`). The glue code is `lounge.js`.
 
 ## Rules for channels
 

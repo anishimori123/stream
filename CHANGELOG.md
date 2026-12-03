@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.6.0 (2026-12-02, 22:40 PT)
+
+**Time spent:** about 10 minutes
+
+**What changed**
+- New **Lounge ON/OFF** button in the player. ON sends the sound through the Mastering Lounge engine
+  (its **Car** room, plus Auto Match aimed at car speakers) before it goes to Bluetooth.
+- Works for saved episodes and your mixtapes. Streamed episodes use it when the show's server allows it;
+  otherwise the player says "Lounge not allowed by this show" and plays the normal sound.
+- Turning it OFF is instant (true bypass). Turning it ON mid-episode restarts the episode at the same spot.
+- The engine files are copied into `lounge/` and cached by the service worker, so it works offline too.
+
+**Why**
+- Make podcasts and mixtapes sound as good as Mastering Lounge when playing in the car.
+
+**Known limits**
+- Not tested on a phone yet. With the screen locked, Android might treat the sound differently
+  (lock-screen / car buttons, or the sound stopping). If that happens, turn Lounge OFF.
+- Japan TV and YouTube can't use it.
+
 ## v0.5.0 (2026-11-18, 22:20 PT)
 
 **Time spent:** about 25 minutes

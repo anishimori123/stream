@@ -5,10 +5,13 @@
   const chipsEl = document.getElementById("pod-chips");
   const infoEl = document.getElementById("pod-info");
   const bar = document.getElementById("pod-bar");
-  const audio = document.getElementById("pod-audio");
+  let audio = document.getElementById("pod-audio"); // can be swapped for a fresh copy by lounge.js
   const titleEl = document.getElementById("pod-title");
   const showEl = document.getElementById("pod-show");
   const speedBtn = document.getElementById("pod-speed");
+  const loungeBtn = document.getElementById("pod-lounge");
+  // Player events are heard on the bar (capture phase), so they keep working if the <audio> is swapped.
+  const onAudio = (type, fn) => bar.addEventListener(type, (e) => { if (e.target === audio) fn(e); }, true);
 
   let shows = [];
   let filter = "all";
@@ -147,18 +150,33 @@
   }
 
   // Shared by the Podcasts tab and the Mixtapes tab (window.StreamPlayer).
-  function startAudio(src, ep, show, subtitle) {
+  let startToken = 0;
+  async function startAudio(src, ep, show, subtitle, atTime) {
     current = { ep, show };
-    audio.src = src;
+    lastSrc = { src, subtitle };
+    const token = ++startToken;
     titleEl.textContent = ep.title;
     showEl.textContent = subtitle;
+    // Lounge sound: maybe plug the player into the Mastering Lounge engine (see lounge.js).
+    let lounge = false;
+    if (window.Lounge && Lounge.supported()) {
+      audio.pause();
+      const r = await Lounge.prepare(audio, src);
+      if (token !== startToken) return; // you tapped another episode meanwhile
+      audio = r.el;
+      lounge = r.lounge;
+    }
+    audio.src = src;
+    showEl.textContent = subtitle + (lounge === true ? " · Lounge sound" : lounge === "blocked" ? " · Lounge not allowed by this show" : "");
     bar.hidden = false;
     document.body.classList.add("has-podbar");
-    const pos = store.get(POS_KEY, {})[ep.id];
+    const pos = atTime != null ? atTime : store.get(POS_KEY, {})[ep.id];
     audio.addEventListener("loadedmetadata", () => {
       if (pos && pos < audio.duration - 10) audio.currentTime = pos;
     }, { once: true });
     audio.playbackRate = store.get("stream.pod.speed", 1);
+    showSpeed();
+    showLounge();
     audio.play().catch(() => {});
     setMediaSession(ep, show);
     render();
@@ -179,14 +197,14 @@
 
   // Remember where you stopped (every few seconds).
   let lastSave = 0;
-  audio.addEventListener("timeupdate", () => {
+  onAudio("timeupdate", () => {
     if (!current || Date.now() - lastSave < 5000) return;
     lastSave = Date.now();
     const all = store.get(POS_KEY, {});
     all[current.ep.id] = Math.floor(audio.currentTime);
     store.set(POS_KEY, all);
   });
-  audio.addEventListener("ended", () => {
+  onAudio("ended", () => {
     if (!current) return;
     const all = store.get(POS_KEY, {});
     delete all[current.ep.id];
@@ -237,7 +255,29 @@
     store.set("stream.pod.speed", audio.playbackRate);
     showSpeed();
   });
-  audio.addEventListener("ratechange", showSpeed);
+  onAudio("ratechange", showSpeed);
+
+  // Lounge sound ON/OFF (Mastering Lounge's Car room, see lounge.js).
+  let lastSrc = null; // what startAudio needs to restart the current episode
+  function showLounge() {
+    if (!window.Lounge || !Lounge.supported()) { loungeBtn.hidden = true; return; }
+    const on = Lounge.isOn();
+    loungeBtn.textContent = on ? "Lounge ON" : "Lounge OFF";
+    loungeBtn.classList.toggle("on", on);
+  }
+  loungeBtn.addEventListener("click", () => {
+    const on = !Lounge.isOn();
+    const restart = Lounge.setOn(on, audio);
+    showLounge();
+    if (restart && current && lastSrc) {
+      // This episode started with Lounge OFF: restart it through the engine at the same spot.
+      const wasPlaying = !audio.paused;
+      startAudio(lastSrc.src, current.ep, current.show, lastSrc.subtitle, audio.currentTime).then(() => { if (!wasPlaying) audio.pause(); });
+    } else if (current && lastSrc) {
+      showEl.textContent = lastSrc.subtitle + (on && Lounge.isPlugged(audio) ? " · Lounge sound" : "");
+    }
+  });
+  showLounge();
 
   // Lock-screen / car Bluetooth controls
   function setMediaSession(ep, show) {

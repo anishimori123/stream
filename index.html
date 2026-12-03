@@ -92,6 +92,7 @@
         <div id="pod-title" class="name"></div>
         <div id="pod-show" class="desc"></div>
       </div>
+      <button id="pod-lounge" class="speed auto" title="Lounge sound: Mastering Lounge Car room">Lounge ON</button>
       <button id="pod-auto" class="speed auto" title="Play the next episode automatically">Auto-next ON</button>
       <button id="pod-speed" class="speed" title="Playback speed">1×</button>
     </div>
@@ -99,6 +100,28 @@
   </div>
 
   <script src="app.js"></script>
+  <!-- Lounge sound: Mastering Lounge engine (copied from the mastering-lounge repo, see lounge/README.md) -->
+  <script src="lounge/src/core/namespace.js"></script>
+  <script src="lounge/src/core/dsp.js"></script>
+  <script src="lounge/src/core/worklet.js"></script>
+  <script src="lounge/src/core/settings.js"></script>
+  <script src="lounge/src/core/presets.js"></script>
+  <script src="lounge/src/core/meter.js"></script>
+  <script src="lounge/src/effects/dynamics/compressor/compressor.js"></script>
+  <script src="lounge/src/effects/dynamics/limiter/limiter.js"></script>
+  <script src="lounge/src/effects/dynamics/punch/punch.js"></script>
+  <script src="lounge/src/effects/dynamics/multiband/multiband.js"></script>
+  <script src="lounge/src/effects/eq/tone-eq/tone-eq.js"></script>
+  <script src="lounge/src/effects/eq/user-eq/user-eq.js"></script>
+  <script src="lounge/src/effects/reverb/room-reverb/room-reverb.js"></script>
+  <script src="lounge/src/effects/spatial/stereo/stereo.js"></script>
+  <script src="lounge/src/effects/saturation/exciter/exciter.js"></script>
+  <script src="lounge/src/effects/bass/bass-enhancer/bass-enhancer.js"></script>
+  <script src="lounge/src/effects/chains/car-enhancer/car-enhancer.js"></script>
+  <script src="lounge/src/effects/monitor/car-check/car-check.js"></script>
+  <script src="lounge/src/effects/mastering/auto-match/auto-match.js"></script>
+  <script src="lounge/src/engine.js"></script>
+  <script src="lounge.js"></script>
   <script src="podcasts.js"></script>
   <script src="mixtapes.js"></script>
 </body>
