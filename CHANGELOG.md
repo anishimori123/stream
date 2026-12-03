@@ -1,8 +1,8 @@
 # Changelog
 
-## v0.6.0 (2026-12-02, 22:55 PT)
+## v0.6.0 (2026-12-02, 22:40 PT)
 
-**Time spent:** about 45 minutes
+**Time spent:** about 10 minutes
 
 **What changed**
 - New **Lounge ON/OFF** button in the player. ON sends the sound through the Mastering Lounge engine
