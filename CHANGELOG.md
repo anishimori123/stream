@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.6.2 (2026-12-02, 23:10 PT)
+
+**Time spent:** about 15 minutes
+
+**What changed**
+- Phones now use a **light** Lounge engine: the same Car room recipe (rumble cut, deep bass boost,
+  less mud, clearer voices, a bit of air, bass overtones, glue compressor, safety limiter), built only from
+  the browser's own fast building blocks. It does about 1/20 of the work of the full engine.
+- PCs still use the full Mastering Lounge engine.
+
+**Why**
+- With Lounge ON, podcasts were choppy on the Pixel. The full engine uses about 25% of a fast PC
+  processor just for sound, which is too much for a phone.
+
+**Known limits**
+- The light engine has no room reverb, no loudness match and no Auto Match, so it sounds close to the
+  Car room but not identical, and a little louder than Lounge OFF.
+
 ## v0.6.1 (2026-12-02, 22:50 PT)
 
 **Time spent:** about 5 minutes
