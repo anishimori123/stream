@@ -301,9 +301,12 @@
 
   // ---------- sub-tabs ----------
   // Crush On You gets its own sub-tab so its 1,000+ episodes don't crowd the tech shows.
+  // Music mix shows get their own sub-tab (great for hearing Lounge sound on music).
+  const MUSIC = new Set(["cashesclay", "glibstylez"]);
   const SUBS = [
-    { id: "main", label: "🎙 Tech & Leaders", has: (showId) => showId !== "crushonyou" },
+    { id: "main", label: "🎙 Tech & Leaders", has: (showId) => showId !== "crushonyou" && !MUSIC.has(showId) },
     { id: "crush", label: "💘 Crush On You", has: (showId) => showId === "crushonyou" },
+    { id: "music", label: "🎧 Hip Hop Mixes", has: (showId) => MUSIC.has(showId) },
   ];
   let sub = "main";
   let query = "";

@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.6.3 (2026-12-02, 23:25 PT)
+
+**Time spent:** about 20 minutes
+
+**What changed**
+- New Podcasts sub-tab **🎧 Hip Hop Mixes** with two weekly DJ mix shows:
+  - **DJ Cashesclay (Kiss FM Mixshow):** current rap, German and US, new mix about every week.
+  - **DJ GlibStylez Hip Hop Mixshow:** new underground and boom-bap hip hop.
+- Both are hosted on hearthis.at, which allows Lounge sound and ⬇ Save.
+
+**Why**
+- To hear how music sounds with Lounge ON. Many hip-hop mix shows are on SoundCloud or other hosts
+  that block Lounge, so these were picked because they work with it.
+
 ## v0.6.2 (2026-12-02, 23:10 PT)
 
 **Time spent:** about 15 minutes
