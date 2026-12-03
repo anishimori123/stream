@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:24:15.147Z",
+ "updated": "2026-12-03T07:12:02.356Z",
  "shows": [
   {
    "id": "acquired",
@@ -126,6 +126,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "substack:post:227563037",
+     "title": "Anthropic & OpenAI should release their secret internal models",
+     "date": "2026-12-02T19:23:03.000Z",
+     "duration": 1481,
+     "size": 23696657,
+     "url": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
+     "summary": "Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) – Intro (00:01:06) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55) – The real world is the only "
+    },
+    {
      "id": "substack:post:226789196",
      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
      "date": "2026-11-27T18:01:14.000Z",
@@ -223,15 +232,6 @@
      "size": 134921551,
      "url": "https://api.substack.com/feed/podcast/213682035/9231941671d781aaea5fd995c256ad24.mp3",
      "summary": "Ajeya Cotra is a researcher at METR, where she works on threat modeling for loss-of-control risks from advanced AI. Before that, she led the technical AI safety program at what is now Coefficient Giving. She is one the three authors of METR and Redwood Research’s “ Brief independ"
-    },
-    {
-     "id": "substack:post:213603862",
-     "title": "The rise and fall of agent civilizations",
-     "date": "2026-08-31T20:36:53.000Z",
-     "duration": 1480,
-     "size": 23685046,
-     "url": "https://api.substack.com/feed/podcast/213603862/1e27c584393e0d2044654bcd88d38e5c.mp3",
-     "summary": "This is a video recording of a post I wrote last week. You can read the original here . This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit www.dwarkesh.com"
     }
    ]
   },
@@ -356,7 +356,7 @@
    "id": "nopriors",
    "name": "No Priors",
    "feed": "https://feeds.megaphone.fm/nopriors",
-   "image": "https://megaphone.imgix.net/podcasts/803e0244-9d0f-11ed-923a-4bb54bf77468/image/NO_PRIORS_ALBUM_and_PROFILE_PIC-01.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/803e0244-9d0f-11ed-923a-4bb54bf77468/image/NO_PRIORS_ALBUM_and_PROFILE_PIC-01.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "keepAll": false,
    "episodes": [
     {
@@ -710,6 +710,24 @@
    "image": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/5316480e-ea86-4e25-af85-b3ee012000f7/image.jpg?t=1770830945&size=Large",
    "keepAll": true,
    "episodes": [
+    {
+     "id": "3b93779a-522f-4024-876e-b513013f2a6e",
+     "title": "Iris wants more with Jimmy & hopes to spend the holidays together! Will he say yes?",
+     "date": "2026-12-02T19:16:18.000Z",
+     "duration": 440,
+     "size": 7093586,
+     "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/3b93779a-522f-4024-876e-b513013f2a6e/audio.mp3?utm_source=Podcast&in_playlist=5316480e-ea86-4e25-af85-b3ee012000f7",
+     "summary": "See omnystudio.com/listener for privacy information."
+    },
+    {
+     "id": "d8022010-fe19-44bb-a965-b514013d0921",
+     "title": "Steven paid rent every month, so why are they getting evicted? Tamika's hiding secrets!",
+     "date": "2026-12-02T19:15:55.000Z",
+     "duration": 405,
+     "size": 6525165,
+     "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/d8022010-fe19-44bb-a965-b514013d0921/audio.mp3?utm_source=Podcast&in_playlist=5316480e-ea86-4e25-af85-b3ee012000f7",
+     "summary": "See omnystudio.com/listener for privacy information."
+    },
     {
      "id": "8fed886b-c55d-49a6-ac9f-b5120139622f",
      "title": "Alphonse is surprising his long-distance love Nina for the holidays, but she's got a surprise too!",
@@ -10798,6 +10816,240 @@
      "size": 3678792,
      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/dba21f0e-4194-4790-bddc-b3ee0158fb90/audio.mp3?utm_source=Podcast&in_playlist=5316480e-ea86-4e25-af85-b3ee012000f7",
      "summary": "Kaneetra wants to know why the man who was all over her in the club, now isn't trying to hang out! Listen to this episode of the Sana G Morning Show's \"Crush on You,\" and then listen to past episodes if you have some time to kill!"
+    }
+   ]
+  },
+  {
+   "id": "cashesclay",
+   "name": "DJ Cashesclay (Kiss FM Mixshow)",
+   "feed": "https://hearthis.at/djcashesclay/podcast/",
+   "image": "https://img.hearthis.at/6/2/3/_/uploads/9177938/image_user/w1400_h1400_q70_ptrue_v2_m1763069362----cropped_1763069354326.jpg?m=1763069362",
+   "keepAll": false,
+   "episodes": [
+    {
+     "id": "14784637",
+     "title": "Dj Cashesclay Deutschrap vs. U.S Beats Kiss FM Mixshow VÖ:26.11.2026",
+     "date": "2026-11-27T12:45:00.000Z",
+     "duration": 1848,
+     "size": 326033286,
+     "url": "https://hearthis.at/djcashesclay/dj-cashesclay-kiss-fm-mixshow-26112026/listen.mp3?s=1nf",
+     "summary": "DEUTSCHRAP VS. US BEATS – KISS FM RADIOSHOW 30 Minuten exklusive DJ Edits, Remixe, A-cappella- und Instrumental-Blends! Neben einem abwechslungsreichen Mini-Mix erwartet euch als besonderes Highlight meine knapp 20-minütige Version des MEGADOLLON REMIX von Bonez MC. Jeder einzeln"
+    },
+    {
+     "id": "14763510",
+     "title": "Dj Cashesclay - Deutschrap vs. U.S Beats  Kiss FM Mixshow VÖ:12.11.2026",
+     "date": "2026-11-12T18:30:00.000Z",
+     "duration": 1971,
+     "size": 78856360,
+     "url": "https://hearthis.at/djcashesclay/dj-cashesclay-deutschrap-vs-us-beats-kiss-fm-mixshow-12112026/listen.mp3?s=TcG",
+     "summary": "WICKED WEDNESDAY MIX SHOW – LIVE AUF TWITCH! Deutschrap trifft auf legendäre US-Beats – und das Ganze jetzt auch LIVE! Jeden Mittwoch von 19:00 bis 21:00 Uhr bringen DJ Cashesclay & DJ ZDEE die Wicked Wednesday Mix Show direkt aus dem 2B Studio auf Twitch! Freut euch auf exklusiv"
+    },
+    {
+     "id": "14757920",
+     "title": "DJ CASHESCLAY DEUTSCHRAP vs. U.S BEATS / Kiss FM Mixshow VÖ: 05.11.2026",
+     "date": "2026-11-05T11:00:00.000Z",
+     "duration": 1874,
+     "size": 74980833,
+     "url": "https://hearthis.at/djcashesclay/dj-cashesclay-kissfm-show-05112026/listen.mp3?s=bHa",
+     "summary": "DONNERSTAG KISS FM – HEUTE AUF HEARTHIS! Yo Family! Wer ges die DEUTSCHRAP VS. US-BEATS SHOW auf KISS FM verpasst hat, kann sich den Mix jetzt auf YouTube gönnen! Fette Beats, legendäre Classics und jede Menge Hip-Hop-Vibes! Also Boxen aufdrehen, Lautstärke hoch und ab geht’s! HI"
+    },
+    {
+     "id": "14723642",
+     "title": "DJ CASHESCLAY DEUTSCHRAP vs. U.S BEATS / Kiss FM MIxshow VÖ: 15.10.2026",
+     "date": "2026-10-15T17:30:25.000Z",
+     "duration": 1875,
+     "size": 75034123,
+     "url": "https://hearthis.at/djcashesclay/kiss-fm-mixshow-15102026/listen.mp3?s=3g7",
+     "summary": "Booking: djcashesclay@gmx.de"
+    },
+    {
+     "id": "14682639",
+     "title": "Dj Cashesclay - Deutschrap vs. U.S Beats  Kiss FM Mixshow 17.09.2026",
+     "date": "2026-09-18T14:07:57.000Z",
+     "duration": 1914,
+     "size": 76572213,
+     "url": "https://hearthis.at/djcashesclay/dj-cashesclay-deutschrap-vs-us-beats-kiss-fm-mixshow-17092026/listen.mp3?s=7zS",
+     "summary": "Booking: djcashesclay@gmx.de"
+    },
+    {
+     "id": "14636080",
+     "title": "Dj Cashesclay - Deutschrap vs. U.S Beats - Kiss FM Mixshow 20.08.2026",
+     "date": "2026-08-20T19:07:48.000Z",
+     "duration": 1880,
+     "size": 331767328,
+     "url": "https://hearthis.at/djcashesclay/dj-cashesclay-kiss-fm-mixshow-20082026/listen.mp3?s=CM3",
+     "summary": "Booking: djcashesclay@gmx.de"
+    },
+    {
+     "id": "14625627",
+     "title": "Dj Cashesclay - Deutschrap vs. U.S Beats - Kiss FM Mixshow 13.08.2026",
+     "date": "2026-08-13T15:50:55.000Z",
+     "duration": 1836,
+     "size": 73450058,
+     "url": "https://hearthis.at/djcashesclay/dj-cashesclay-deutschrap-vs-us-beats-kiss-fm-mixshow-13082026/listen.mp3?s=mbO",
+     "summary": "Booking: djcashesclay@gmx.de"
+    },
+    {
+     "id": "14615855",
+     "title": "Dj Cashesclay -Deutschrap vs. U.S Beats Kiss FM Mixshow 06.08.2026",
+     "date": "2026-08-06T19:39:05.000Z",
+     "duration": 1981,
+     "size": 79262825,
+     "url": "https://hearthis.at/djcashesclay/kiss-fm-mixshow-05082026/listen.mp3?s=yi6",
+     "summary": "Booking: djcashesclay@gmx.de"
+    },
+    {
+     "id": "14605135",
+     "title": "Dj Cashesclay - Deutschrap vs. U.S Beats : Kiss FM Mixshow 30.07.2026",
+     "date": "2026-07-31T05:40:38.000Z",
+     "duration": 1880,
+     "size": 75215237,
+     "url": "https://hearthis.at/djcashesclay/dj-cashesclay-deutschrap-vs-us-beats-kiss-fm-mixshow-30072026/listen.mp3?s=4Si",
+     "summary": "Booking: djcashesclay@gmx.de"
+    },
+    {
+     "id": "14590103",
+     "title": "Dj Cashesclay Kiss FM Mixshow Deutschrap vs. U.S Beats 23.07.2026",
+     "date": "2026-07-22T22:48:30.000Z",
+     "duration": 1812,
+     "size": 72505470,
+     "url": "https://hearthis.at/djcashesclay/kiss-fm-mixshow-23072026/listen.mp3?s=hv7",
+     "summary": "Booking: djcashesclay@gmx.de"
+    },
+    {
+     "id": "14517496",
+     "title": "Dj Cashesclay - Deutschrap vs. U.S Beats / Kiss FM Mixshow 18.06.2026",
+     "date": "2026-06-23T20:28:54.000Z",
+     "duration": 1826,
+     "size": 73058534,
+     "url": "https://hearthis.at/djcashesclay/dj-cashesclay-kiss-fm-mixshow-18062026/listen.mp3?s=MGz",
+     "summary": "Booking: djcashesclay@gmx.de"
+    },
+    {
+     "id": "14458360",
+     "title": "Dj Cashesclay - Deutschrap vs. U.S Beats / KISSFM Mixshow 04.06.2026",
+     "date": "2026-06-04T21:50:34.000Z",
+     "duration": 1861,
+     "size": 74473324,
+     "url": "https://hearthis.at/djcashesclay/dj-cashesclay-kissfm-mixshow-462026/listen.mp3?s=8oG",
+     "summary": "Booking: djcashesclay@gmx.de"
+    }
+   ]
+  },
+  {
+   "id": "glibstylez",
+   "name": "DJ GlibStylez Hip Hop Mixshow",
+   "feed": "https://hearthis.at/glibstylez/podcast.xml",
+   "image": "https://img.hearthis.at/6/4/7/_/uploads/70677/image_user/w1400_h1400_q70_ptrue_v2_m1783555070----cropped_1783555065746.jpg?m=1783555070",
+   "keepAll": false,
+   "episodes": [
+    {
+     "id": "14791640",
+     "title": "DJ GlibStylez - The Underground Bangerz Hip Hop Mixshow Vol.154",
+     "date": "2026-12-02T12:45:49.000Z",
+     "duration": 4087,
+     "size": 1177220976,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol154/listen.mp3?s=Z7s",
+     "summary": "THIS IS Vol.154 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!! Follow me: https://l"
+    },
+    {
+     "id": "14782544",
+     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mix Vol.261",
+     "date": "2026-11-25T20:25:12.000Z",
+     "duration": 6074,
+     "size": 1749560802,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mix-vol261/listen.mp3?s=KPh",
+     "summary": "This is Vol.261 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
+    },
+    {
+     "id": "14770303",
+     "title": "DJ GlibStylez - The Underground Bangerz Hip Hop Mixshow Vol.153",
+     "date": "2026-11-17T12:45:50.000Z",
+     "duration": 3830,
+     "size": 1103221492,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol153/listen.mp3?s=L2z",
+     "summary": "THIS IS Vol.153 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!!Follow me: https://li"
+    },
+    {
+     "id": "14761315",
+     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.260",
+     "date": "2026-11-10T21:53:58.000Z",
+     "duration": 5786,
+     "size": 1666568310,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mix-vol260/listen.mp3?s=YP1",
+     "summary": "This is Vol.260 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
+    },
+    {
+     "id": "14752640",
+     "title": "DJ GlibStylez - The Underground Bangerz Hip Hop Mixshow Vol.152",
+     "date": "2026-11-04T06:34:55.000Z",
+     "duration": 4837,
+     "size": 1393062376,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol152/listen.mp3?s=15z",
+     "summary": "THIS IS Vol.152 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!! Follow me: https://l"
+    },
+    {
+     "id": "14743499",
+     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.259",
+     "date": "2026-10-28T10:39:55.000Z",
+     "duration": 5264,
+     "size": 1516090738,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mix-vol259/listen.mp3?s=K8w",
+     "summary": "This is Vol.259 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
+    },
+    {
+     "id": "14732535",
+     "title": "DJ GlibStylez - The Underground Bangerz Hip Hop Mixshow Vol.151",
+     "date": "2026-10-21T00:09:35.000Z",
+     "duration": 4224,
+     "size": 1216784104,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol151/listen.mp3?s=4gW",
+     "summary": "THIS IS Vol.151 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!! Follow me: https://l"
+    },
+    {
+     "id": "14721966",
+     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.258",
+     "date": "2026-10-14T01:40:30.000Z",
+     "duration": 6290,
+     "size": 1811713384,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mix-vol258/listen.mp3?s=S1C",
+     "summary": "This is Vol.258 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
+    },
+    {
+     "id": "14711107",
+     "title": "DJ GlibStylez - The Underground Bangerz Hip hop Mixshow Vol.150",
+     "date": "2026-10-07T01:29:18.000Z",
+     "duration": 4075,
+     "size": 1173659782,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol150/listen.mp3?s=qjD",
+     "summary": "THIS IS Vol.150 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!! Follow me: https://l"
+    },
+    {
+     "id": "14699732",
+     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.257",
+     "date": "2026-09-30T12:47:38.000Z",
+     "duration": 5690,
+     "size": 1638988612,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mix-vol257/listen.mp3?s=WzA",
+     "summary": "This is Vol.257 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
+    },
+    {
+     "id": "14689292",
+     "title": "DJ GlibStylez - The Underground Bangerz Hip Hop Mixshow Vol.149",
+     "date": "2026-09-23T12:30:59.000Z",
+     "duration": 4379,
+     "size": 1261338994,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol149/listen.mp3?s=ul4",
+     "summary": "THIS IS Vol.149 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!! Follow me: https://l"
+    },
+    {
+     "id": "14677407",
+     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.256",
+     "date": "2026-09-15T11:56:49.000Z",
+     "duration": 5980,
+     "size": 1722262846,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mixshow-vol256/listen.mp3?s=BZ7",
+     "summary": "This is Vol.256 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
     }
    ]
   }
