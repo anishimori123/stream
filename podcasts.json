@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:12:02.356Z",
+ "updated": "2026-12-04T07:54:52.970Z",
  "shows": [
   {
    "id": "acquired",
@@ -360,6 +360,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "aa8b54e2-eea1-11f1-a330-4bb7827505b6",
+     "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+     "date": "2026-12-03T11:00:00.000Z",
+     "duration": 2274,
+     "size": 0,
+     "url": "https://traffic.megaphone.fm/PDP9765743126.mp3",
+     "summary": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manufacturing plants: plastic recyclers, gra"
+    },
+    {
      "id": "8fd14988-e40e-11f1-99ee-ebfb28833f04",
      "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
      "date": "2026-11-19T11:44:00.000Z",
@@ -457,15 +466,6 @@
      "size": 0,
      "url": "https://traffic.megaphone.fm/PDP7720707490.mp3",
      "summary": "As generative AI hits hardware and latency bottlenecks, Stanford professor, diffusion pioneer, and Inception co-founder and CEO Stefano Ermon is betting on a radical new architecture. Stefano joins Sarah Guo to talk about Inception, and how his team is applying diffusion architec"
-    },
-    {
-     "id": "2ecd3b38-aca0-11f1-b6c4-13e4bbce7d30",
-     "title": "Coinbase’s Everything Exchange: Agentic Finance, Stablecoins, and Tokenization with CEO Brian Armstrong",
-     "date": "2026-09-10T10:00:00.000Z",
-     "duration": 2709,
-     "size": 0,
-     "url": "https://traffic.megaphone.fm/PDP7232498988.mp3",
-     "summary": "From the tokenization of real-world assets to funding research on anti-aging therapeutics, Coinbase co-founder and CEO Brian Armstrong is focused on solving meta-problems for the benefit of society. Brian joins Elad Gil this episode to discuss the intersections of artificial inte"
     }
    ]
   },
@@ -710,6 +710,15 @@
    "image": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/5316480e-ea86-4e25-af85-b3ee012000f7/image.jpg?t=1770830945&size=Large",
    "keepAll": true,
    "episodes": [
+    {
+     "id": "d5edfbe6-0f43-4421-baf5-b515013dd7e6",
+     "title": "Mark & Angela are almost 2 years in! He's making today their OFFICIAL anniversary!",
+     "date": "2026-12-03T19:18:05.000Z",
+     "duration": 376,
+     "size": 6070003,
+     "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/d5edfbe6-0f43-4421-baf5-b515013dd7e6/audio.mp3?utm_source=Podcast&in_playlist=5316480e-ea86-4e25-af85-b3ee012000f7",
+     "summary": "See omnystudio.com/listener for privacy information."
+    },
     {
      "id": "3b93779a-522f-4024-876e-b513013f2a6e",
      "title": "Iris wants more with Jimmy & hopes to spend the holidays together! Will he say yes?",
