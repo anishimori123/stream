@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.6.4 (2026-12-06, 11:25 PT)
+
+**Time spent:** about 10 minutes
+
+**What changed**
+- New **Nate Dogg mix** section in the Mixtapes tab: 18 songs (Area Codes, Lay Low, The Set Up, Multiply,
+  So Fly and more). Each one opens YouTube's search for the song's official video.
+- Room at the top for a **"Play my Nate Dogg playlist"** button that opens your own YouTube playlist
+  (set `playlist` in `channels.json` → `natedogg`).
+
+**Why**
+- A Nate Dogg mix in the app, using official videos only (re-uploading the songs isn't allowed).
+
+**Known limits**
+- YouTube plays the sound, so Lounge sound can't change it.
+
 ## v0.6.3 (2026-12-02, 23:25 PT)
 
 **Time spent:** about 20 minutes

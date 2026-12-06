@@ -91,8 +91,8 @@
   });
 
   // ---------- render ----------
-  function renderLinks(links) {
-    linksEl.innerHTML = "";
+  function renderLinks(links, target = linksEl) {
+    target.innerHTML = "";
     for (const l of links) {
       const li = $("li");
       const a = $("a", "item");
@@ -102,7 +102,7 @@
       t.append($("div", "name", l.name), $("div", "desc", l.desc || ""));
       a.append(t);
       li.append(a);
-      linksEl.append(li);
+      target.append(li);
     }
   }
 
@@ -155,7 +155,13 @@
 
   fetch("channels.json", { cache: "no-cache" })
     .then((r) => r.json())
-    .then((d) => renderLinks(d.mixtapes || []))
+    .then((d) => {
+      renderLinks(d.mixtapes || []);
+      // Nate Dogg mix: your own YouTube playlist first (if set), then each song.
+      const n = d.natedogg || {};
+      const top = n.playlist ? [{ name: "▶ Play my Nate Dogg playlist", desc: "Your playlist on YouTube, all songs in a row.", icon: "📺", url: n.playlist }] : [];
+      renderLinks(top.concat(n.songs || []), document.getElementById("nate-list"));
+    })
     .catch(() => {});
   render();
 })();
