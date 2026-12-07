@@ -159,9 +159,10 @@
       renderLinks(d.mixtapes || []);
       // Nate Dogg mix: "play all" and your own playlist first (if set), then each song.
       const n = d.natedogg || {};
-      const top = [];
-      if (n.playAll) top.push({ name: "▶ Play all 18 in a row", desc: "Opens YouTube and plays the whole mix, one song after another.", icon: "🔁", url: n.playAll });
-      if (n.playlist) top.push({ name: "▶ Play my Nate Dogg playlist", desc: "Your playlist on YouTube, all songs in a row.", icon: "📺", url: n.playlist });
+      // Your own playlist wins; the quick "Untitled List" is only a backup when no playlist is set.
+      const top = n.playlist
+        ? [{ name: "▶ Play my Nate Dogg playlist", desc: "Your own YouTube playlist, all songs in a row.", icon: "📺", url: n.playlist }]
+        : n.playAll ? [{ name: "▶ Play all 18 in a row", desc: "Opens YouTube and plays the whole mix, one song after another.", icon: "🔁", url: n.playAll }] : [];
       renderLinks(top.concat(n.songs || []), document.getElementById("nate-list"));
     })
     .catch(() => {});
