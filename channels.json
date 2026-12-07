@@ -142,117 +142,118 @@
     }
   ],
   "natedogg": {
-    "_note": "Nate Dogg mix. 'playlist' is the link to Atsu's own YouTube playlist (leave empty to hide it). Each song opens YouTube search for the official video.",
+    "_note": "Nate Dogg mix. 'playAll' plays every song in a row on YouTube (made from the video ids, in order; up to 50). 'playlist' is the link to Atsu's own YouTube playlist (leave empty to hide it). Each song opens its video on YouTube.",
     "playlist": "",
     "songs": [
       {
         "name": "1. Area Codes",
         "desc": "Ludacris feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Ludacris+Area+Codes+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=DwGKDF9Y1r4"
       },
       {
         "name": "2. Lay Low",
         "desc": "Snoop Dogg feat. Nate Dogg, Master P, Butch Cassidy & Tha Eastsidaz",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Snoop+Dogg+Lay+Low+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=hnlIiDBFlEA"
       },
       {
         "name": "3. How Long Will They Mourn Me?",
         "desc": "Thug Life feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Thug+Life+How+Long+Will+They+Mourn+Me%3F+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=aI5jmgIxLgg"
       },
       {
         "name": "4. Nobody Does It Better",
         "desc": "Nate Dogg feat. Warren G",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Nate+Dogg+Nobody+Does+It+Better+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=3kDTC8wP3Po"
       },
       {
         "name": "5. Where I'm From",
         "desc": "The Game feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=The+Game+Where+I%27m+From+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=oq36KSpiq_s"
       },
       {
         "name": "6. The Set Up",
         "desc": "Obie Trice feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Obie+Trice+The+Set+Up+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=kGSf-Ngzz_A"
       },
       {
         "name": "7. Girls All Pause",
         "desc": "Kurupt feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Kurupt+Girls+All+Pause+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=ncLoEunRqCc"
       },
       {
         "name": "8. Warrior Pt. 2",
         "desc": "Lloyd Banks feat. Eminem, Nate Dogg & 50 Cent",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Lloyd+Banks+Warrior+Pt.+2+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=mAPpy0zXc1o"
       },
       {
         "name": "9. I Got Love",
         "desc": "Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Nate+Dogg+I+Got+Love+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=MRwHd3PWgyo"
       },
       {
         "name": "10. Multiply",
         "desc": "Xzibit feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Xzibit+Multiply+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=rvFOYMuABMY"
       },
       {
         "name": "11. Oh No",
         "desc": "Mos Def & Pharoahe Monch feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Mos+Def+%26+Pharoahe+Monch+Oh+No+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=JHQMqZP4tZk"
       },
       {
         "name": "12. So Fly",
         "desc": "213 (Snoop Dogg, Warren G & Nate Dogg)",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=213+So+Fly+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=kM_9B7qTlZU"
       },
       {
         "name": "13. The Streets",
         "desc": "WC feat. Snoop Dogg & Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=WC+The+Streets+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=vr2jSR_ML9s"
       },
       {
         "name": "14. Skandalouz",
         "desc": "2Pac feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=2Pac+Skandalouz+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=QSQV5iIV14o"
       },
       {
         "name": "15. Lonely Girl",
         "desc": "213 (Snoop Dogg, Warren G & Nate Dogg)",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=213+Lonely+Girl+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=UT2Ik2hM1cU"
       },
       {
         "name": "16. Child of the Night",
         "desc": "Ludacris feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Ludacris+Child+of+the+Night+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=1nAGRK_j8qI"
       },
       {
         "name": "17. Time's Up",
         "desc": "Jadakiss feat. Nate Dogg",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Jadakiss+Time%27s+Up+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=trOK7wx8GDo"
       },
       {
         "name": "18. Where I Wanna Be",
         "desc": "Shade Sheist feat. Nate Dogg & Kurupt",
         "icon": "🎤",
-        "url": "https://www.youtube.com/results?search_query=Shade+Sheist+Where+I+Wanna+Be+Nate+Dogg+official"
+        "url": "https://www.youtube.com/watch?v=8HxBL1I014M"
       }
-    ]
+    ],
+    "playAll": "https://www.youtube.com/watch_videos?video_ids=DwGKDF9Y1r4,hnlIiDBFlEA,aI5jmgIxLgg,3kDTC8wP3Po,oq36KSpiq_s,kGSf-Ngzz_A,ncLoEunRqCc,mAPpy0zXc1o,MRwHd3PWgyo,rvFOYMuABMY,JHQMqZP4tZk,kM_9B7qTlZU,vr2jSR_ML9s,QSQV5iIV14o,UT2Ik2hM1cU,1nAGRK_j8qI,trOK7wx8GDo,8HxBL1I014M"
   }
 }

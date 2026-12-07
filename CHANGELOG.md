@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.6.5 (2026-12-06, 17:35 PT)
+
+**Time spent:** about 10 minutes
+
+**What changed**
+- Nate Dogg mix: new **▶ Play all 18 in a row** button at the top. It opens YouTube with all 18 songs
+  queued, so they play one after another.
+- Each song now opens its exact video (official artist channel or official "Topic" upload where one
+  exists), not a search page.
+
+**Why**
+- So the mix keeps playing on its own.
+
+**Known limits**
+- On Android, free YouTube stops when the screen turns off; playing in the background needs YouTube Premium.
+- "Lonely Girl" (213) has no official upload, so it uses the most-watched fan upload, which could disappear.
+
 ## v0.6.4 (2026-12-06, 11:25 PT)
 
 **Time spent:** about 10 minutes
