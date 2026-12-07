@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.6.6 (2026-12-06, 17:40 PT)
+
+**Time spent:** about 5 minutes
+
+**What changed**
+- The Nate Dogg mix's top button is now **▶ Play my Nate Dogg playlist**: it opens your own
+  YouTube playlist (all 18 songs, plus Music & Me) instead of a temporary "Untitled List".
+
+**Why**
+- The temporary list showed up in YouTube as "Untitled List".
+
+**Known limits**
+- The playlist is Private, so it only plays when you're signed in to your YouTube account.
+
 ## v0.6.5 (2026-12-06, 17:35 PT)
 
 **Time spent:** about 10 minutes
