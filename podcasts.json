@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:54:52.970Z",
+ "updated": "2026-12-07T08:05:45.843Z",
  "shows": [
   {
    "id": "acquired",
@@ -8,6 +8,15 @@
    "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg",
    "keepAll": false,
    "episodes": [
+    {
+     "id": "e64dae75-e910-4ac1-995d-d2766fcd27a2",
+     "title": "LEGO",
+     "date": "2026-12-07T03:09:48.000Z",
+     "duration": 14484,
+     "size": 231787315,
+     "url": "https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3",
+     "summary": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential "
+    },
     {
      "id": "9c3ce276-af3c-49a3-9d45-94b784b9c6a5",
      "title": "Seinfeld",
@@ -106,15 +115,6 @@
      "size": 151629480,
      "url": "https://pscrb.fm/rss/p/media.transistor.fm/0f470567/18269289.mp3",
      "summary": "Why has Acquired — seemingly against all odds — “worked”? It's a puzzling question: episodes are four hours long, they come out infrequently, and they usually don’t have guests or video. Hardly the standard-issue playbook for podcasting success! And yet well over a million smart,"
-    },
-    {
-     "id": "4537f61d-0ec1-4837-92e0-9270d140e6d2",
-     "title": "Coca-Cola",
-     "date": "2025-11-24T03:00:17.000Z",
-     "duration": 14015,
-     "size": 224306005,
-     "url": "https://pscrb.fm/rss/p/media.transistor.fm/95f9fcf7/68ea94eb.mp3",
-     "summary": "Coca-Cola is… sugar water. And somehow it’s also America, Christmas, summertime, friendship and happiness. Today we tell the story of how The Coca-Cola Company amazingly transmogrified a beverage into emotion in all of our collective psyches, and ALSO built one of the most incred"
     }
    ]
   },
