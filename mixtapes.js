@@ -157,9 +157,11 @@
     .then((r) => r.json())
     .then((d) => {
       renderLinks(d.mixtapes || []);
-      // Nate Dogg mix: your own YouTube playlist first (if set), then each song.
+      // Nate Dogg mix: "play all" and your own playlist first (if set), then each song.
       const n = d.natedogg || {};
-      const top = n.playlist ? [{ name: "▶ Play my Nate Dogg playlist", desc: "Your playlist on YouTube, all songs in a row.", icon: "📺", url: n.playlist }] : [];
+      const top = [];
+      if (n.playAll) top.push({ name: "▶ Play all 18 in a row", desc: "Opens YouTube and plays the whole mix, one song after another.", icon: "🔁", url: n.playAll });
+      if (n.playlist) top.push({ name: "▶ Play my Nate Dogg playlist", desc: "Your playlist on YouTube, all songs in a row.", icon: "📺", url: n.playlist });
       renderLinks(top.concat(n.songs || []), document.getElementById("nate-list"));
     })
     .catch(() => {});

@@ -4,7 +4,7 @@ A small web app with three tabs:
 
 - **Japan TV:** official, free Japan TV streams.
 - **Learning:** a list of interviews with tech leaders (Jensen Huang and others), plus your own list.
-- **Mixtapes:** J.PERIOD's official pages, a **Nate Dogg mix** (18 official YouTube videos, edit them in `channels.json` → `natedogg`), plus **➕ Add audio file** to save your own mixtape files in the app for offline listening.
+- **Mixtapes:** J.PERIOD's official pages, a **Nate Dogg mix** (18 YouTube videos with a **Play all** button that plays them in a row; edit them in `channels.json` → `natedogg`), plus **➕ Add audio file** to save your own mixtape files in the app for offline listening.
 - **Podcasts:** the newest episodes of tech-leader podcasts. Save episodes on your phone and play them later with no internet (great for the car).
 
 It runs in any browser and can be **installed like an app** on Windows and on an Android phone (Pixel). It is free to host and use.
