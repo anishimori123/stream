@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:18:08.090Z",
+ "updated": "2026-12-10T02:59:03.919Z",
  "shows": [
   {
    "id": "acquired",
@@ -710,6 +710,15 @@
    "image": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/5316480e-ea86-4e25-af85-b3ee012000f7/image.jpg?t=1770830945&size=Large",
    "keepAll": true,
    "episodes": [
+    {
+     "id": "cfb248df-1502-43e9-9e05-b51b01282bb5",
+     "title": "Nick and his girl Theresa have been doing long distance for months so he wants to surprise her & let her know he's coing home for the holidays!",
+     "date": "2026-12-09T17:59:52.000Z",
+     "duration": 393,
+     "size": 6346335,
+     "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/cfb248df-1502-43e9-9e05-b51b01282bb5/audio.mp3?utm_source=Podcast&in_playlist=5316480e-ea86-4e25-af85-b3ee012000f7",
+     "summary": "See omnystudio.com/listener for privacy information."
+    },
     {
      "id": "75c6a550-b391-4ba3-a476-b51a0130649f",
      "title": "Jessica dumped Darren last year, but now she wants him back! Problem is, he's engaged!",
