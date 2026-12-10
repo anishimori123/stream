@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:59:03.919Z",
+ "updated": "2026-12-10T22:39:00.862Z",
  "shows": [
   {
    "id": "acquired",
@@ -356,9 +356,18 @@
    "id": "nopriors",
    "name": "No Priors",
    "feed": "https://feeds.megaphone.fm/nopriors",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/803e0244-9d0f-11ed-923a-4bb54bf77468/image/NO_PRIORS_ALBUM_and_PROFILE_PIC-01.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/803e0244-9d0f-11ed-923a-4bb54bf77468/image/NO_PRIORS_ALBUM_and_PROFILE_PIC-01.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "keepAll": false,
    "episodes": [
+    {
+     "id": "9f4e991a-f453-11f1-870a-5fa37c4fd105",
+     "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+     "date": "2026-12-10T11:00:00.000Z",
+     "duration": 2911,
+     "size": 0,
+     "url": "https://traffic.megaphone.fm/PDP6562642866.mp3",
+     "summary": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their AI software engineer, is reshaping enterprise AI, software engineering, and cybersecurity.&nbsp; Scott joins Elad Gil and Sarah Guo to talk ab"
+    },
     {
      "id": "aa8b54e2-eea1-11f1-a330-4bb7827505b6",
      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
@@ -457,15 +466,6 @@
      "size": 0,
      "url": "https://traffic.megaphone.fm/PDP3274846886.mp3",
      "summary": "Can AI transform legacy incumbents rather than replacing them? Sequence Holdings co-founder and CEO Michael Lee joins Sarah Guo to discuss how holding company structures and engineering integrations are reshaping market leaders from the inside out. Michael details Sequence’s $7.7"
-    },
-    {
-     "id": "51c4092c-b309-11f1-8603-fb8d30e1277f",
-     "title": "Why Diffusion Will Win AI Inference with Inception Co-Founder and CEO Stefano Ermon",
-     "date": "2026-09-18T10:00:00.000Z",
-     "duration": 2293,
-     "size": 0,
-     "url": "https://traffic.megaphone.fm/PDP7720707490.mp3",
-     "summary": "As generative AI hits hardware and latency bottlenecks, Stanford professor, diffusion pioneer, and Inception co-founder and CEO Stefano Ermon is betting on a radical new architecture. Stefano joins Sarah Guo to talk about Inception, and how his team is applying diffusion architec"
     }
    ]
   },
@@ -710,6 +710,15 @@
    "image": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/5316480e-ea86-4e25-af85-b3ee012000f7/image.jpg?t=1770830945&size=Large",
    "keepAll": true,
    "episodes": [
+    {
+     "id": "2456a342-47d3-4b59-bb2d-b51c0101f9e5",
+     "title": "Julie flashed on Daniel after their first date was ruined by the mother of his kids, so now she wants to apologize",
+     "date": "2026-12-10T15:44:24.000Z",
+     "duration": 405,
+     "size": 6530208,
+     "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/2456a342-47d3-4b59-bb2d-b51c0101f9e5/audio.mp3?utm_source=Podcast&in_playlist=5316480e-ea86-4e25-af85-b3ee012000f7",
+     "summary": "See omnystudio.com/listener for privacy information."
+    },
     {
      "id": "cfb248df-1502-43e9-9e05-b51b01282bb5",
      "title": "Nick and his girl Theresa have been doing long distance for months so he wants to surprise her & let her know he's coing home for the holidays!",
@@ -10971,6 +10980,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "14802698",
+     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.262",
+     "date": "2026-12-10T10:58:18.000Z",
+     "duration": 3798,
+     "size": 1093998522,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mix-vol262/listen.mp3?s=GW6",
+     "summary": "This is Vol.262 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
+    },
+    {
      "id": "14791640",
      "title": "DJ GlibStylez - The Underground Bangerz Hip Hop Mixshow Vol.154",
      "date": "2026-12-02T12:45:49.000Z",
@@ -11068,15 +11086,6 @@
      "size": 1261338994,
      "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol149/listen.mp3?s=ul4",
      "summary": "THIS IS Vol.149 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!! Follow me: https://l"
-    },
-    {
-     "id": "14677407",
-     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.256",
-     "date": "2026-09-15T11:56:49.000Z",
-     "duration": 5980,
-     "size": 1722262846,
-     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mixshow-vol256/listen.mp3?s=BZ7",
-     "summary": "This is Vol.256 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
     }
    ]
   }
