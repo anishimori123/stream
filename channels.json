@@ -143,7 +143,7 @@
   ],
   "natedogg": {
     "_note": "Nate Dogg mix. 'playAll' plays every song in a row on YouTube (made from the video ids, in order; up to 50). 'playlist' is the link to Atsu's own YouTube playlist (leave empty to hide it). Each song opens its video on YouTube.",
-    "playlist": "",
+    "playlist": "https://www.youtube.com/playlist?list=PLal9UrfIilXs",
     "songs": [
       {
         "name": "1. Area Codes",
