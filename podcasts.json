@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:54:31.456Z",
+ "updated": "2026-12-16T08:32:03.877Z",
  "shows": [
   {
    "id": "acquired",
@@ -710,6 +710,15 @@
    "image": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/5316480e-ea86-4e25-af85-b3ee012000f7/image.jpg?t=1770830945&size=Large",
    "keepAll": true,
    "episodes": [
+    {
+     "id": "df53950b-0caf-4203-b065-b52101009993",
+     "title": "Stacy's been dropping pregnancy hints, but Joseph is CLUELESS! She's breaking the news LIVE with us TODAY!",
+     "date": "2026-12-15T15:36:40.000Z",
+     "duration": 275,
+     "size": 4450018,
+     "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/df53950b-0caf-4203-b065-b52101009993/audio.mp3?utm_source=Podcast&in_playlist=5316480e-ea86-4e25-af85-b3ee012000f7",
+     "summary": "See omnystudio.com/listener for privacy information."
+    },
     {
      "id": "5a61adf7-6b7e-4397-a9df-b52001262f2a",
      "title": "Calvin got arrested for something petty but Rhonda doesn't care how minor it is, she won't talk to him!",
@@ -10989,6 +10998,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "14810310",
+     "title": "DJ GlibStylez - The Underground Bangerz Hip Hop Mixshow Vol.155",
+     "date": "2026-12-16T05:24:13.000Z",
+     "duration": 4319,
+     "size": 1243894368,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol155/listen.mp3?s=671",
+     "summary": "THIS IS Vol.155 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!! Follow me: https://l"
+    },
+    {
      "id": "14802698",
      "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.262",
      "date": "2026-12-10T10:58:18.000Z",
@@ -11086,15 +11104,6 @@
      "size": 1638988612,
      "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mix-vol257/listen.mp3?s=WzA",
      "summary": "This is Vol.257 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
-    },
-    {
-     "id": "14689292",
-     "title": "DJ GlibStylez - The Underground Bangerz Hip Hop Mixshow Vol.149",
-     "date": "2026-09-23T12:30:59.000Z",
-     "duration": 4379,
-     "size": 1261338994,
-     "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol149/listen.mp3?s=ul4",
-     "summary": "THIS IS Vol.149 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!! Follow me: https://l"
     }
    ]
   }
