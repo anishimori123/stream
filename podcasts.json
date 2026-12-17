@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:02:49.155Z",
+ "updated": "2026-12-17T12:59:58.104Z",
  "shows": [
   {
    "id": "acquired",
@@ -360,6 +360,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "e99086a2-f9bf-11f1-a9e9-f3ff43f922e4",
+     "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+     "date": "2026-12-17T11:00:00.000Z",
+     "duration": 1687,
+     "size": 0,
+     "url": "https://traffic.megaphone.fm/PDP3056685044.mp3",
+     "summary": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advance"
+    },
+    {
      "id": "9f4e991a-f453-11f1-870a-5fa37c4fd105",
      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
      "date": "2026-12-10T11:00:00.000Z",
@@ -457,15 +466,6 @@
      "size": 0,
      "url": "https://traffic.megaphone.fm/PDP7579412568.mp3",
      "summary": "Founder and CEO of full-stack AI chip company Fractile, Walter Goodwin, joins Sarah Guo to discuss the bets he’s made on the future of the chip market as other major players like Broadcom, NVIDIA, and AMD try to accelerate their workloads. They discuss the difference in Fractile’"
-    },
-    {
-     "id": "e2eb4b88-b7c1-11f1-a5c5-4b2557d321bc",
-     "title": "Re-Founding Incumbents for the AI Era with Sequence Holdings Co-Founder and CEO Michael Lee",
-     "date": "2026-09-24T10:00:00.000Z",
-     "duration": 2564,
-     "size": 0,
-     "url": "https://traffic.megaphone.fm/PDP3274846886.mp3",
-     "summary": "Can AI transform legacy incumbents rather than replacing them? Sequence Holdings co-founder and CEO Michael Lee joins Sarah Guo to discuss how holding company structures and engineering integrations are reshaping market leaders from the inside out. Michael details Sequence’s $7.7"
     }
    ]
   },
