@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:57:40.277Z",
+ "updated": "2026-12-21T05:37:18.849Z",
  "shows": [
   {
    "id": "acquired",
@@ -477,6 +477,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "https://lexfridman.com/?p=7849",
+     "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+     "date": "2026-12-20T22:41:25.000Z",
+     "duration": 9626,
+     "size": 115784705,
+     "url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
+     "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, sub"
+    },
+    {
      "id": "https://lexfridman.com/?p=7841",
      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
      "date": "2026-12-01T22:43:29.000Z",
@@ -574,15 +583,6 @@
      "size": 189853118,
      "url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_ffmpeg.mp3",
      "summary": "Jean-Baptiste Kempf is lead developer of VLC and president of VideoLAN. Kieran Kunhya is a longtime FFmpeg contributor, codec engineer, and the person behind the now-infamous FFmpeg account on X. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep"
-    },
-    {
-     "id": "https://lexfridman.com/?p=6441",
-     "title": "#495 – Vikings, Ragnar, Berserkers, Valhalla & the Warriors of the Viking Age",
-     "date": "2026-04-09T17:43:17.000Z",
-     "duration": 7796,
-     "size": 93553684,
-     "url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_lars_brownworth.mp3",
-     "summary": "Lars Brownworth is a historian, teacher, podcaster, and author specializing in Viking history, medieval Europe, and the Byzantine Empire. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep495-sc See below for timestamps, transcript, and to give f"
     }
    ]
   },
