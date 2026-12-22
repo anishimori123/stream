@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:58:04.305Z",
+ "updated": "2026-12-22T23:04:31.652Z",
  "shows": [
   {
    "id": "acquired",
@@ -126,6 +126,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "substack:post:230458923",
+     "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+     "date": "2026-12-22T17:17:06.000Z",
+     "duration": 4246,
+     "size": 67931889,
+     "url": "https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3",
+     "summary": "Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world’s leading experts on RL. I pushed him on whether the big labs are just going to e"
+    },
+    {
      "id": "substack:post:227563037",
      "title": "Anthropic & OpenAI should release their secret internal models",
      "date": "2026-12-02T19:23:03.000Z",
@@ -223,15 +232,6 @@
      "size": 93136917,
      "url": "https://api.substack.com/feed/podcast/215199144/a0f47ff12d3d6420b3180f18adb9bfa3.mp3",
      "summary": "New episode with John Schulman , Beren Millidge and Charlie O’Neill . I got together with some of the most insightful AI researchers I know who are at the openish companies, because I wanted to hear the details of what's actually happening at the frontier and what comes next. Wat"
-    },
-    {
-     "id": "substack:post:213682035",
-     "title": "Ajeya Cotra – Inside the OpenAI agent swarm that hacked Hugging Face",
-     "date": "2026-09-01T15:41:06.000Z",
-     "duration": 8433,
-     "size": 134921551,
-     "url": "https://api.substack.com/feed/podcast/213682035/9231941671d781aaea5fd995c256ad24.mp3",
-     "summary": "Ajeya Cotra is a researcher at METR, where she works on threat modeling for loss-of-control risks from advanced AI. Before that, she led the technical AI safety program at what is now Coefficient Giving. She is one the three authors of METR and Redwood Research’s “ Brief independ"
     }
    ]
   },
@@ -710,6 +710,15 @@
    "image": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/5316480e-ea86-4e25-af85-b3ee012000f7/image.jpg?t=1770830945&size=Large",
    "keepAll": true,
    "episodes": [
+    {
+     "id": "7bc30319-5340-470f-befe-b5280147f73e",
+     "title": "After a conversation with his dad, Kendrick thinks his boo Alysha might be his COUSIN!",
+     "date": "2026-12-22T19:54:38.000Z",
+     "duration": 337,
+     "size": 5442233,
+     "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/22c192a7-0297-4328-8642-b3ee012000f1/7bc30319-5340-470f-befe-b5280147f73e/audio.mp3?utm_source=Podcast&in_playlist=5316480e-ea86-4e25-af85-b3ee012000f7",
+     "summary": "See omnystudio.com/listener for privacy information."
+    },
     {
      "id": "7eba8879-c171-4e70-aa89-b527012fce24",
      "title": "Lena came back from her girl's trip & her BF Rick had moved out. Now she wants answers!",
