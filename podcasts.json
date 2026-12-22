@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:33:06.290Z",
+ "updated": "2026-12-22T13:58:04.305Z",
  "shows": [
   {
    "id": "acquired",
@@ -360,6 +360,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "48a0b2ba-fd90-11f1-bf7a-432fe7120438",
+     "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+     "date": "2026-12-22T11:00:00.000Z",
+     "duration": 2356,
+     "size": 0,
+     "url": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+     "summary": "NVIDIA’s next chapter could reshape not just AI, but America’s economy, national security, and the future of the company itself. In this special episode of No Priors, Sarah Guo and Gavin Baker are joined by Jensen Huang, Founder, President and CEO of NVIDIA to speak about his ret"
+    },
+    {
      "id": "e99086a2-f9bf-11f1-a9e9-f3ff43f922e4",
      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
      "date": "2026-12-17T11:00:00.000Z",
@@ -457,15 +466,6 @@
      "size": 0,
      "url": "https://traffic.megaphone.fm/PDP1028435739.mp3",
      "summary": "Is the future of frontier AI open or closed? ReflectionAI co-founder and CEO Misha Laskin joins Sarah Guo and Elad Gil to discuss the launch of Beam, the company’s 500 billion parameter open-weight reasoning model. Misha breaks down the pre-training and reinforcement learning req"
-    },
-    {
-     "id": "44fa0b1c-be0b-11f1-b00d-cb6a27141e9e",
-     "title": "Frontier Chips for Frontier AI Labs, with Walter Goodwin, Founder/CEO of Fractile",
-     "date": "2026-10-02T10:00:00.000Z",
-     "duration": 2138,
-     "size": 0,
-     "url": "https://traffic.megaphone.fm/PDP7579412568.mp3",
-     "summary": "Founder and CEO of full-stack AI chip company Fractile, Walter Goodwin, joins Sarah Guo to discuss the bets he’s made on the future of the chip market as other major players like Broadcom, NVIDIA, and AMD try to accelerate their workloads. They discuss the difference in Fractile’"
     }
    ]
   },
