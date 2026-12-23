@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:04:31.652Z",
+ "updated": "2026-12-23T22:54:43.909Z",
  "shows": [
   {
    "id": "acquired",
@@ -11034,6 +11034,15 @@
    "keepAll": false,
    "episodes": [
     {
+     "id": "14819748",
+     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.263",
+     "date": "2026-12-23T13:43:21.000Z",
+     "duration": 4309,
+     "size": 1241262072,
+     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mix-vol263/listen.mp3?s=KW8",
+     "summary": "This is Vol.263 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
+    },
+    {
      "id": "14810310",
      "title": "DJ GlibStylez - The Underground Bangerz Hip Hop Mixshow Vol.155",
      "date": "2026-12-16T05:24:13.000Z",
@@ -11131,15 +11140,6 @@
      "size": 1173659782,
      "url": "https://hearthis.at/glibstylez/dj-glibstylez-underground-bangerz-vol150/listen.mp3?s=qjD",
      "summary": "THIS IS Vol.150 of The Underground BANGERZ Hip Hop Mixshow!! Strictly Underground Hardcore Hip Hop (NO MAINSTREAM NO MUMBLE RAP) REAL HIP HOP IS NOT ON THE RADIO! Nothing but Boom Bap beats & lyricism.. pure uncut UNDERGROUND HIP HOP!!! Thanks for tuning in!! Follow me: https://l"
-    },
-    {
-     "id": "14699732",
-     "title": "DJ GlibStylez - The INFAMOUS Boom Bap Soul Hip Hop Mixshow Vol.257",
-     "date": "2026-09-30T12:47:38.000Z",
-     "duration": 5690,
-     "size": 1638988612,
-     "url": "https://hearthis.at/glibstylez/dj-glibstylez-boom-bap-soul-mix-vol257/listen.mp3?s=WzA",
-     "summary": "This is Vol.257 of the INFAMOUS Boom Bap Soul Hip Hop Mix Series! As always the vibes are underground, experimental, chill, soulful, lo-fi boom bap beats & treats! SEE TRACKLIST in comment section and PLEASE SHOW THESE ARTISTS SOME LOVE on social media, Soundcloud, Bandcamp, Spot"
     }
    ]
   }
